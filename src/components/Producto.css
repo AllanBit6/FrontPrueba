@@ -10,4 +10,10 @@
     font-size: 16px;
     font-family: Arial, Helvetica, sans-serif;
     color: rgb(115, 124, 250);
+    font-weight: bold;
+}
+
+.producto-value{
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(0, 0, 0);
 }
