@@ -1,10 +1,7 @@
 import Producto from "./Producto.jsx"
 import './Lista.css'
-import { getProductos } from "../services/serviceProducto.js";  
 
-function Lista(){
-
-    let productos = getProductos()
+function Lista({ productos }){
 
         return(
             <div className="lista-container">
