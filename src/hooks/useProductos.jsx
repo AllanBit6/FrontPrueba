@@ -1,12 +1,16 @@
-import { useState } from 'react'
-import { addProductos, getProductos  } from '../services/serviceProducto'
+import { useEffect, useState } from 'react'
+import { addProductos, getProductos } from '../services/serviceProducto'
 
 export default function useProductos(){
-    const [productos, setProductos] = useState(getProductos)
+    const [productos, setProductos] = useState([])
 
-    function subirProducto(producto){
-        addProductos(producto)
-        setProductos(getProductos())
+    useEffect(() => {
+        getProductos().then(setProductos).catch(console.error)
+    }, [])
+
+    async function subirProducto(producto){
+        await addProductos(producto)
+        setProductos(await getProductos())
     }
 
     function obtenerProductos(){
