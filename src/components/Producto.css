@@ -1,0 +1,13 @@
+.producto-card{
+    background-color: #ffffff;
+    width: 90%;
+    padding: 10px;
+    border-radius: 5px;
+    
+}
+
+.producto-text{
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(115, 124, 250);
+}

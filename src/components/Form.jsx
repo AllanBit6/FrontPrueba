@@ -1,17 +1,19 @@
+import './Form.css'
+
 function Form(){
 
     return(
 
-        <div>
-            <form>
+        <div className="formulario-container">
+            <form className="formulario">
 
-                <p>Ingreso de productos</p>
+                <p className="titulo-formulario">Ingreso de productos</p>
 
-                <input type="text" placeholder="Nombre" />
-                <input type="number" placeholder="Cantidad" />
-                <input type="number" placeholder="Precio" />
+                <input type="text" placeholder="Nombre" className="input-formulario"/>
+                <input type="number" placeholder="Cantidad" className="input-formulario"/>
+                <input type="number" placeholder="Precio" className="input-formulario"/>
 
-                <button>Agregar</button>
+                <button className="boton-formulario">Agregar</button>
             </form>
         </div>    
 

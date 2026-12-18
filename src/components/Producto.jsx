@@ -1,11 +1,13 @@
+import './Producto.css'
+
 function Producto(){
 
     return(
-        <div>
-            <p>ID: </p>
-            <p>Nombre: </p>
-            <p>Cantidad: </p>
-            <p>Precio: </p>
+        <div className="producto-card">
+            <p className='producto-text'>ID: </p>
+            <p className='producto-text'>Nombre: </p>
+            <p className='producto-text'>Cantidad: </p>
+            <p className='producto-text'>Precio: </p>
         </div>
     )
 }
