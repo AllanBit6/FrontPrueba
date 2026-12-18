@@ -30,6 +30,19 @@ export function getProductos(){
 
 export function addProductos(producto){
 
-    productos=[...productos, producto]
+    let newProducto = { 
+            id: "N/A",
+            nombre: "", 
+            cantidad: "", 
+            precio: "" 
+    }
 
+    newProducto.nombre = producto.nombre;
+    newProducto.cantidad = producto.cantidad;
+    newProducto.precio = producto.precio;
+
+
+    
+    productos=[...productos, newProducto]
+    console.log(productos)
 }
